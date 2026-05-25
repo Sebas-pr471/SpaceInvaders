@@ -1,2 +1,0 @@
-# SpaceInvaders
-ProyectoFinalLAB_INFO
